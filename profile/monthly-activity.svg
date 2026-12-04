@@ -1,8 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="285" viewBox="0 0 1000 285" role="img" aria-labelledby="title">
-<title id="title">Monthly contribution trend</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="285" viewBox="0 0 1000 285" role="img" aria-labelledby="title desc">
+<title id="title">Monthly GitHub contribution activity</title>
+<desc id="desc">Monthly GitHub contribution activity for GitHub user priyanshu015211.</desc>
 <rect width="1000" height="285" rx="18" fill="#0D1117"/>
-<rect x="1" y="1" width="998" height="283" rx="17" fill="none" stroke="#79668A"/>
-<text x="36" y="52" fill="#F7F3EF" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Monthly contribution trend</text>
-<text x="500" y="142" text-anchor="middle" fill="#F7C55D" font-family="Segoe UI,Arial,sans-serif" font-size="17">Waiting for the first GitHub Actions update</text>
-<text x="500" y="174" text-anchor="middle" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="13">Monthly public contribution totals for the past 12 months</text>
+<rect x="1" y="1" width="998" height="283" rx="17" fill="none" stroke="#79668A" stroke-opacity=".85"/>
+<text x="34" y="38" fill="#F7F3EF" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start">Monthly contribution trend</text>
+<text x="966" y="38" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">PAST 12 MONTHS</text>
+<line x1="56" y1="220" x2="944" y2="220" stroke="#5A515F" stroke-opacity=".8"/>
+<rect x="81.5" y="215.0" width="34" height="2.0" rx="5" fill="#79668A"/>
+<text x="98.5" y="207.0" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">0</text>
+<text x="98.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Jan</text>
+<rect x="154.5" y="215.0" width="34" height="2.0" rx="5" fill="#79668A"/>
+<text x="171.5" y="207.0" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">0</text>
+<text x="171.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Feb</text>
+<rect x="227.5" y="215.0" width="34" height="2.0" rx="5" fill="#79668A"/>
+<text x="244.5" y="207.0" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">0</text>
+<text x="244.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Mar</text>
+<rect x="300.5" y="190.0" width="34" height="25.0" rx="5" fill="#79668A"/>
+<text x="317.5" y="182.0141242937853" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">61</text>
+<text x="317.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Apr</text>
+<rect x="373.5" y="70.0" width="34" height="145.0" rx="5" fill="#79668A"/>
+<text x="390.5" y="62" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">354</text>
+<text x="390.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">May</text>
+<rect x="446.5" y="209.7" width="34" height="5.3" rx="5" fill="#79668A"/>
+<text x="463.5" y="201.67514124293785" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">13</text>
+<text x="463.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Jun</text>
+<rect x="519.5" y="194.9" width="34" height="20.1" rx="5" fill="#79668A"/>
+<text x="536.5" y="186.92937853107344" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">49</text>
+<text x="536.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Jul</text>
+<rect x="592.5" y="152.7" width="34" height="62.3" rx="5" fill="#79668A"/>
+<text x="609.5" y="144.74011299435028" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">152</text>
+<text x="609.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Aug</text>
+<rect x="665.5" y="160.1" width="34" height="54.9" rx="5" fill="#79668A"/>
+<text x="682.5" y="152.1129943502825" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">134</text>
+<text x="682.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Sep</text>
+<rect x="738.5" y="197.8" width="34" height="17.2" rx="5" fill="#79668A"/>
+<text x="755.5" y="189.79661016949152" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">42</text>
+<text x="755.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Oct</text>
+<rect x="811.5" y="188.4" width="34" height="26.6" rx="5" fill="#79668A"/>
+<text x="828.5" y="180.37570621468927" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">65</text>
+<text x="828.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Nov</text>
+<rect x="884.5" y="201.1" width="34" height="13.9" rx="5" fill="#F7C55D"/>
+<text x="901.5" y="193.07344632768363" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">34</text>
+<text x="901.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Dec</text>
+<text x="56" y="270" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="start">Monthly totals include public commits, pull requests, issues, and code reviews.</text>
 </svg>
