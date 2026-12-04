@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:312E81,25:4338CA,50:4F46E5,75:7C3AED,100:8B5CF6&text=Priyanshu%20Bhagat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Software%20Engineering%20%7C%20Machine%20Learning&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:3C3840,35:79668A,65:79668A,82:F7C55D,100:3C3840&text=Priyanshu%20Bhagat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Software%20Engineering%20%7C%20Machine%20Learning&descAlignY=58&animation=fadeIn"/>
 
 <br>
 
@@ -19,7 +19,7 @@ Building practical AI-powered applications, data-driven systems, and scalable so
 <br>
 
 <a href="https://priyanshu-r-portifolio.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit-79668A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/priyanshu-bhagat-92238239a">
@@ -36,7 +36,7 @@ Building practical AI-powered applications, data-driven systems, and scalable so
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=priyanshu015211&style=flat-square&color=7C3AED"/>
+<img src="https://komarev.com/ghpvc/?username=priyanshu015211&style=flat-square&color=79668A"/>
 
 </div>
 
