@@ -1,44 +1,46 @@
-name: Update README stats cards
+name: Update GitHub profile stats
 
 on:
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "scripts/generate_profile_stats.py"
+      - ".github/workflows/update-readme-stats.yml"
 
 permissions:
   contents: write
 
 jobs:
-  update-cards:
+  generate-profile-cards:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
-      - name: Generate GitHub statistics card
-        uses: stats-organization/github-readme-stats-action@v2
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=3C3840&title_color=F7C55D&text_color=F7F3EF&icon_color=79668A&ring_color=F7C55D
-          path: profile/github-stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          python-version: "3.x"
 
-      - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=3C3840&title_color=F7C55D&text_color=F7F3EF
-          path: profile/top-languages.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate GitHub profile cards and activity graphs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_profile_stats.py
 
-      - name: Commit updated cards
+      - name: Commit generated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
           if git diff --cached --quiet; then
-            echo "Stats cards are already up to date."
+            echo "Profile graphics are already up to date."
             exit 0
           fi
-          git commit -m "chore: update GitHub profile stats cards"
+          git commit -m "chore: refresh GitHub profile activity graphics"
           git push

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title">
+<title id="title">Contribution activity</title>
+<rect width="1000" height="250" rx="18" fill="#0D1117"/>
+<rect x="1" y="1" width="998" height="248" rx="17" fill="none" stroke="#79668A"/>
+<text x="36" y="52" fill="#F7F3EF" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Contribution activity</text>
+<text x="500" y="125" text-anchor="middle" fill="#F7C55D" font-family="Segoe UI,Arial,sans-serif" font-size="17">Waiting for the first GitHub Actions update</text>
+<text x="500" y="157" text-anchor="middle" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="13">A daily contribution calendar for the past 365 days</text>
+</svg>

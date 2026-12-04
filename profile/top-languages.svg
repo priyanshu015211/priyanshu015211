@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title">
+<title id="title">Most used languages</title>
+<rect width="1000" height="300" rx="18" fill="#0D1117"/>
+<rect x="1" y="1" width="998" height="298" rx="17" fill="none" stroke="#79668A"/>
+<text x="36" y="52" fill="#F7F3EF" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Most used languages</text>
+<text x="500" y="150" text-anchor="middle" fill="#F7C55D" font-family="Segoe UI,Arial,sans-serif" font-size="17">Waiting for the first GitHub Actions update</text>
+<text x="500" y="182" text-anchor="middle" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="13">Weighted language breakdown from your original public repositories</text>
+</svg>
