@@ -1,537 +1,183 @@
 <!-- ========================================================= -->
-<!--                        HEADER                             -->
+<!--                    PRIYANSHU BHAGAT                      -->
 <!-- ========================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:3C3840,35:79668A,65:79668A,82:F7C55D,100:3C3840&text=Priyanshu%20Bhagat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Software%20Engineering%20%7C%20Machine%20Learning&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:3C3840,38:79668A,72:79668A,88:F7C55D,100:3C3840&text=Priyanshu%20Bhagat&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20%20%E2%80%A2%20%20Software%20Engineering%20%20%E2%80%A2%20%20Backend%20Development&descAlignY=58&animation=fadeIn" alt="Priyanshu Bhagat profile banner" />
 
 <br>
 
-# Priyanshu Bhagat
+### AI & Machine Learning Undergraduate · Software Developer
 
-### AI & Machine Learning Student • Software Developer • Backend & AI Enthusiast
-
-<p>
-Building practical AI-powered applications, data-driven systems, and scalable software.
-</p>
+Building practical machine-learning applications, data workflows, and reliable software systems.
 
 <br>
 
-<a href="https://priyanshu-r-portifolio.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-79668A?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/priyanshu-bhagat-92238239a">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/priyanshu015211">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:priyanshu0@zohomail.in">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://priyanshu-r-portifolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-79668A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/priyanshu-r-bhagat"><img src="https://img.shields.io/badge/LinkedIn-Connect-79668A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/priyanshu015211"><img src="https://img.shields.io/badge/GitHub-Follow-3C3840?style=for-the-badge&logo=github&logoColor=F7C55D" alt="GitHub" /></a>
+<a href="mailto:priyanshu0152@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3C3840?style=for-the-badge&logo=gmail&logoColor=F7C55D" alt="Email" /></a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=priyanshu015211&style=flat-square&color=79668A"/>
+<img src="https://komarev.com/ghpvc/?username=priyanshu015211&style=flat-square&color=79668A&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-# About Me
+## About me
 
-I am an **Artificial Intelligence & Machine Learning undergraduate** at **BMS Institute of Technology & Management, Bengaluru**, interested in building practical software systems that combine AI, machine learning, backend engineering, and data analytics.
+I'm pursuing a **B.Tech in Artificial Intelligence & Machine Learning at BMS Institute of Technology & Management, Bengaluru**. I enjoy working across the practical ML lifecycle: preparing data, building and evaluating models, and turning results into usable dashboards or applications.
 
-My current focus is on moving beyond individual ML models and learning how to build **complete, reliable, production-oriented applications**.
+My current interests are **machine learning, data engineering, backend development, and LLM-assisted incident analysis**. I value reproducible workflows, clear documentation, testing, and engineering decisions that can be explained and verified.
 
-### Areas I Work In
-
-- Artificial Intelligence
-- Machine Learning
-- Backend Development
-- Data Analytics
-- Full Stack Development
-- AI-powered Applications
-- Software Engineering
-- Open Source
-- Developer Tools
-
-### Currently Learning
-
-- System Design
-- Backend Architecture
-- Cloud Computing
-- Docker
-- CI/CD
-- MLOps
-- Large Language Models
-- AI Agents
-- Advanced Machine Learning
+- Currently building: **LLM-Powered Log Triage for Incident Response**
+- Interested in: **AI/ML Engineering and Software Engineering internships**
+- Location: **Bengaluru, India**
 
 ---
 
-# Tech Stack
+## Tech stack
+
+The stack below focuses on tools and technologies reflected in my current projects and development work.
 
 <div align="center">
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css" />
-
-<br><br>
-
-### AI / Machine Learning
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow" />
-
-<br><br>
-
-`Scikit-Learn` • `Pandas` • `NumPy` • `Plotly` • `Prophet` • `Streamlit`
-
-<br><br>
-
-### Backend & Databases
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,firebase" />
-
-<br><br>
-
-### Tools & Development
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,react,spring,mysql,git,github,linux,vscode" alt="Languages and development tools" />
 
 </div>
 
----
-
-# Featured Projects
-
-## 1. UAC Capacity Monitor
-
-### Enterprise Healthcare Forecasting & Analytics Platform
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://priyanshu-uac-capacity-monitor.streamlit.app/)
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshu015211/UAC-Capacity-Monitor)
-
-Developed during my **Machine Learning Internship at Unified Mentor**, this platform uses machine learning and forecasting to analyze healthcare capacity and support data-driven planning.
-
-### Highlights
-
-- Random Forest predictive modeling
-- Prophet forecasting
-- 30 / 60 / 90-day forecasting
-- Feature engineering with lag and rolling statistics
-- KPI monitoring
-- Interactive Plotly dashboards
-- Automated executive summaries
-- Data validation and anomaly detection
-
-### Performance
-
-**R² Score: 0.969**
-
-### Technology
-
-`Python` `Pandas` `NumPy` `Scikit-Learn` `Prophet` `Streamlit` `Plotly`
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, C, C++, Java, JavaScript, TypeScript, SQL |
+| **Machine Learning & Data** | TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib, Plotly, Prophet |
+| **Frontend** | React, Vite |
+| **Backend & APIs** | Java, Spring Boot, REST APIs |
+| **Databases** | MySQL |
+| **Testing & Developer Tools** | pytest, Git, GitHub Actions, Linux, VS Code, Jupyter Notebook, Maven |
+| **Deployment** | Vercel, Render, Streamlit Community Cloud |
+| **Core Concepts** | Data preprocessing, feature engineering, model evaluation, time-series forecasting, NLP, OOP, DSA, DBMS |
 
 ---
 
-## 2. SafeHalo
+## Featured projects
 
-### AI-Enabled Smart Safety Wearable
+### 1. LLM-Powered Log Triage for Incident Response
 
-[![Samsung Anveshana](https://img.shields.io/badge/Samsung%20Anveshana-National%20Finalist-success?style=for-the-badge)](https://github.com/priyanshu015211)
+**Python · Pandas · Hugging Face Hub · JSONL · Parquet · pytest · GitHub Actions**  
+<sub>In progress</sub>
 
-SafeHalo is a smart wearable safety solution designed to provide rapid emergency assistance and location tracking.
+An incident-data and root-cause-analysis workflow focused on preparing application logs and distributed traces for structured, evidence-aware investigation.
 
-### Hardware
+- Implemented an **RCAEval RE2-OB adapter** to normalize log events and distributed-trace spans into structured JSONL artifacts.
+- Processed **95,286 log events** and **165,561 trace spans** across **10 services**.
+- Standardized timestamps to UTC, applied field-aware privacy redaction, and extracted **9 service-dependency edges** with zero conversion failures.
+- Added deterministic event IDs, SHA-256 artifact manifests, preflight checks, and label-blind preprocessing safeguards.
+- Added automated tests; **15 tests passed** in the reported pipeline check.
 
-- ESP32
-- SIM900L GSM
-- Neo-6M GPS
-- MPU6050
-- RFID
-- Battery-powered embedded system
-
-### Features
-
-- One-touch SOS
-- GPS tracking
-- RFID-based indoor tracking
-- Tamper detection
-- Emergency assistance
-- Smart wearable form factor
-
-### Achievement
-
-**Samsung Anveshana National Ideathon — National Finalist**
+<a href="https://github.com/priyanshu015211/LLM-Powered-Log-Triage"><img src="https://img.shields.io/badge/View%20Repository-3C3840?style=for-the-badge&logo=github&logoColor=F7C55D" alt="LLM Log Triage repository" /></a>
 
 ---
 
-## 3. Human Behavior Classification
+### 2. UAC Capacity Monitor
 
-### Wearable Sensor Activity Recognition
+**Python · Pandas · NumPy · Scikit-learn · Prophet · Streamlit · Plotly**  
+<sub>Machine Learning Internship · Unified Mentor · Mar–Jun 2026</sub>
 
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshu015211/human-behavior-classification)
+A data and forecasting dashboard for monitoring capacity trends in the U.S. Department of Health and Human Services Unaccompanied Children Program.
 
-A supervised machine learning project that classifies human activities using wearable sensor data.
+- Processed **1,075 days** of operational data and built interactive monitoring and analytics views.
+- Developed a Random Forest forecasting model with **R² = 0.969** on unseen data.
+- Added **30-, 60-, and 90-day** forecast horizons and a Prophet comparison workflow.
+- Built **10+ interactive charts** for capacity trends, KPIs, anomalies, stress periods, and forecasting.
 
-### Results
-
-**97.11% Accuracy**
-
-### Model
-
-**K-Nearest Neighbors**
-
-### Workflow
-
-- Data preprocessing
-- Feature engineering
-- Model comparison
-- Model evaluation
-- Activity classification
-
-### Technology
-
-`Python` `Scikit-Learn` `Pandas` `NumPy` `Machine Learning`
+<a href="https://github.com/priyanshu015211/UAC-Capacity-Monitor"><img src="https://img.shields.io/badge/Repository-3C3840?style=for-the-badge&logo=github&logoColor=F7C55D" alt="UAC Capacity Monitor repository" /></a>
+<a href="https://priyanshu-uac-capacity-monitor.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Dashboard-79668A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live UAC dashboard" /></a>
 
 ---
 
-## 4. AI Developer Career Intelligence Platform
+### 3. AegisCare 2.0
 
-### AI-Powered Developer Analytics Platform
+**React · TypeScript · Vite · Java 21 · Spring Boot · MySQL 8 · Flyway · JWT**  
+<sub>In development</sub>
 
-An AI platform designed to analyze GitHub profiles and repositories to generate developer insights and career recommendations.
+A healthcare-coordination prototype focused on connected patient journeys, including assessment, emergency visibility, facility coordination, and operational analytics.
 
-### Planned Capabilities
+- Built a frontend and Spring Boot backend with a MySQL 8 persistence target.
+- Added JWT-based authentication and role-based access for **Admin, Clinician, and Coordinator** roles.
+- Scoped patient and triage records by hospital and used Flyway for schema migrations.
+- Structured the application around maintainable backend modules and configurable frontend/API integration.
 
-- GitHub profile analysis
-- Repository quality evaluation
-- Technical skill analysis
-- Coding pattern analysis
-- AI-powered career recommendations
-- Resume improvement
-- Personalized learning roadmaps
-- Developer skill intelligence
-
-### Technology
-
-`Python` `FastAPI` `JavaScript` `GitHub API` `AI/NLP`
-
-**Status:** Active Development
+<a href="https://github.com/priyanshu015211/AegisCare-2.0"><img src="https://img.shields.io/badge/View%20Repository-3C3840?style=for-the-badge&logo=github&logoColor=F7C55D" alt="AegisCare 2.0 repository" /></a>
 
 ---
 
-# Other Projects
+### 4. Human Activity Recognition using Mobile Health Data
 
-<details>
-<summary><strong>AegisCare</strong> — AI-Powered Healthcare Coordination Platform</summary>
+**Python · Scikit-learn · Pandas · NumPy**  
+<sub>Completed</sub>
 
-<br>
+A supervised machine-learning project that classifies human activities using wearable and mobile-health sensor data, including accelerometer and gyroscope readings.
 
-A healthcare platform focused on emergency response, patient prioritization, accessibility, and AI-assisted decision support.
+- Achieved **97.11% accuracy** using **K-Nearest Neighbors (KNN, k=1)**.
+- Compared KNN, Decision Tree, and Logistic Regression models.
+- Applied feature scaling and a stratified train/test split, and evaluated model performance with classification metrics and confusion matrices.
 
-### Features
-
-- AI-assisted emergency workflows
-- Patient prioritization
-- Healthcare accessibility
-- Modular architecture
-- Scalable backend design
-
-### Technology
-
-`Python` `Streamlit` `AI`
-
-[Repository](https://github.com/priyanshu015211/AegisCare)
-
-</details>
-
-<br>
-
-<details>
-<summary><strong>AegisCare 2.0</strong> — Next Generation Healthcare Platform</summary>
-
-<br>
-
-A redesigned version of AegisCare focused on maintainability, modularity, and scalable software architecture.
-
-### Focus
-
-- Clean architecture
-- Modular design
-- Maintainability
-- Extensibility
-- Enterprise software engineering
-
-### Technology
-
-`Java`
-
-**Status:** In Development
-
-</details>
-
-<br>
-
-<details>
-<summary><strong>Heal Together</strong> — Collaborative Digital Healthcare Platform</summary>
-
-<br>
-
-A healthcare platform focused on accessibility and digital healthcare workflows.
-
-### Planned Features
-
-- Authentication
-- Appointment scheduling
-- Patient management
-- Healthcare communication
-- Responsive interface
-
-**Status:** In Development
-
-[Repository](https://github.com/priyanshu015211/Heal-Together)
-
-</details>
+<a href="https://github.com/priyanshu015211/human-behavior-classification"><img src="https://img.shields.io/badge/View%20Repository-3C3840?style=for-the-badge&logo=github&logoColor=F7C55D" alt="Human Activity Recognition repository" /></a>
 
 ---
 
-# Professional Experience
+## Experience & recognition
 
-## Machine Learning Intern
-
-### Unified Mentor • 2025
-
-Developed a predictive analytics platform for healthcare capacity forecasting using machine learning, time-series forecasting, and interactive dashboards.
-
-### Responsibilities
-
-- Developed an interactive Streamlit analytics dashboard
-- Built Random Forest prediction pipelines
-- Implemented Prophet forecasting
-- Performed feature engineering
-- Created KPI monitoring dashboards
-- Built executive summaries
-- Evaluated models using MAE, RMSE, MAPE and R²
-- Implemented preprocessing and data validation
-
-### Technology
-
-`Python` `Scikit-Learn` `Pandas` `NumPy` `Plotly` `Streamlit` `Prophet`
+- **Machine Learning Intern — Unified Mentor (Mar–Jun 2026):** developed the UAC Capacity Monitor forecasting and analytics dashboard.
+- **Samsung ANVESHANA — Solve for Tomorrow National Ideathon Finalist:** recognised for the **SafeHalo** wearable-safety concept.
+- **GirlScript Summer of Code 2026:** ranked **#818 (Top 2%)** among 47,951 participants, with 29 contributions across four projects.
+- Maintains **30+ public repositories** and has made **500+ Git commits**.
 
 ---
 
-## Open Source Contributor
+## Certifications
 
-### GirlScript Summer of Code
-
-Contributed to open-source projects while gaining experience with collaborative development and GitHub workflows.
-
-### Contributions
-
-- Repository contributions
-- Documentation improvements
-- Git workflows
-- Issue resolution
-- Community collaboration
-
-### Tools
-
-`Git` `GitHub` `Markdown`
+- **NPTEL — Cyber Security and Privacy (IIT Madras):** 77%, Elite certification.
+- **DeepLearning.AI — Machine Learning Specialization.**
+- **Deloitte — Data Analytics Job Simulation (Forage).**
+- **Simplilearn — Data Analysis with Python.**
 
 ---
 
-# Achievements
-
-<div align="center">
-
-| Achievement | Result |
-|:---|:---|
-| **Samsung Anveshana** | National Finalist |
-| **Machine Learning Internship** | Built UAC Capacity Monitor |
-| **Human Behavior Classification** | 97.11% Accuracy |
-| **Healthcare Forecasting** | R² Score: 0.969 |
-| **GirlScript Summer of Code** | Open Source Contributor |
-
-</div>
-
----
-
-# Certifications
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Deloitte-Data%20Analytics%20Job%20Simulation-0A66C2?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Simplilearn-Data%20Analytics-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/AI%20Tools-Workshop-4338CA?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/GSSoC-Open%20Source-6D28D9?style=for-the-badge"/>
-
-</div>
-
----
-
-
-
-# GitHub Analytics
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu015211&theme=tokyo-night&hide_border=true&area=true&custom_title=Priyanshu%20Bhagat's%20Contribution%20Activity"
-  width="95%"
-/>
-
-<br><br>
-
-<a href="https://github.com/priyanshu015211">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshu015211&theme=tokyonight"
-    width="95%"
-  />
-</a>
-
-</div>
-
----
-
-# GitHub Overview
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="50%">
-
-### Contributions
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=priyanshu015211&theme=tokyonight&utcOffset=5.5"
-  width="100%"
-/>
-
-</td>
-
-<td align="center" width="50%">
-
-### Languages
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=priyanshu015211&theme=tokyonight"
-  width="100%"
-/>
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
----
-
-# Contribution Activity
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu015211&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity"
-  width="95%"
-/>
-
-</div>
-
----
-
----
-
-# GitHub Profile
+## GitHub activity
 
 <div align="center">
 
 <a href="https://github.com/priyanshu015211">
-<img src="https://img.shields.io/github/followers/priyanshu015211?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=6D28D9"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=priyanshu015211&show_icons=true&hide_border=true&bg_color=3C3840&title_color=F7C55D&text_color=F7F3EF&icon_color=79668A&ring_color=F7C55D" alt="GitHub statistics" />
 </a>
-
-&nbsp;&nbsp;
-
 <a href="https://github.com/priyanshu015211">
-<img src="https://img.shields.io/github/stars/priyanshu015211?style=for-the-badge&logo=github&logoColor=white&label=Stars&color=7C3AED"/>
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://github.com/priyanshu015211?tab=repositories">
-<img src="https://img.shields.io/badge/Public%20Repositories-View-4F46E5?style=for-the-badge&logo=github&logoColor=white"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu015211&layout=compact&hide_border=true&bg_color=3C3840&title_color=F7C55D&text_color=F7F3EF" alt="Most used languages" />
 </a>
 
 <br><br>
 
-<img
-  src="https://komarev.com/ghpvc/?username=priyanshu015211&style=for-the-badge&label=Profile%20Views&color=6D28D9"
-  alt="Profile Views"
-/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu015211&bg_color=3C3840&color=F7F3EF&line=79668A&point=F7C55D&area_color=79668A&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity" />
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/priyanshu015211/priyanshu015211/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution snake animation" />
+
 </div>
 
 ---
-
-
-# Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/priyanshu015211/priyanshu015211/output/github-contribution-grid-snake-dark.svg" width="90%"/>
+### Let's connect
+
+Open to collaborating on practical AI/ML, data, and software engineering projects.
+
+<a href="https://www.linkedin.com/in/priyanshu-r-bhagat"><img src="https://img.shields.io/badge/LinkedIn-79668A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:priyanshu0152@gmail.com"><img src="https://img.shields.io/badge/Email-3C3840?style=flat-square&logo=gmail&logoColor=F7C55D" alt="Email" /></a>
+<a href="https://priyanshu-r-portifolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-79668A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
 </div>
-
----
-
-# Current Focus
-
-```yaml
-name: Priyanshu Bhagat
-
-education:
-  degree: B.Tech
-  specialization: Artificial Intelligence & Machine Learning
-  institute: BMS Institute of Technology & Management
-  location: Bengaluru, India
-
-currently_learning:
-  - System Design
-  - Backend Engineering
-  - Cloud Computing
-  - Docker
-  - CI/CD
-  - MLOps
-  - Large Language Models
-  - Advanced Machine Learning
-
-currently_building:
-  - AI Developer Career Intelligence Platform
-  - AegisCare 2.0
-  - Professional Developer Portfolio
-  - Open Source Projects
-
-exploring:
-  - AI Agents
-  - RAG
-  - Distributed Systems
-  - Scalable Backend Architecture
-  - Cloud Native Development
-
-career_focus:
-  - Software Engineering
-  - AI / Machine Learning
-  - Backend Engineering
-  - Production AI Systems
-  - Open Source
