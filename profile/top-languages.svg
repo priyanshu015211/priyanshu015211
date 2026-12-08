@@ -5,17 +5,17 @@
 <rect x="1" y="1" width="998" height="298" rx="17" fill="none" stroke="#79668A" stroke-opacity=".85"/>
 <text x="34" y="39" fill="#F7F3EF" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start">Most used languages</text>
 <text x="966" y="38" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="end">ORIGINAL PUBLIC REPOSITORIES</text>
-<rect x="36.0" y="68" width="868.8" height="18" fill="#DA5B0B"/>
-<rect x="904.8" y="68" width="42.5" height="18" fill="#F2C94C"/>
-<rect x="947.4" y="68" width="6.4" height="18" fill="#F1E05A"/>
-<rect x="953.8" y="68" width="5.4" height="18" fill="#563D7C"/>
+<rect x="36.0" y="68" width="868.1" height="18" fill="#DA5B0B"/>
+<rect x="904.1" y="68" width="42.8" height="18" fill="#F2C94C"/>
+<rect x="947.0" y="68" width="6.6" height="18" fill="#F1E05A"/>
+<rect x="953.6" y="68" width="5.6" height="18" fill="#563D7C"/>
 <rect x="959.2" y="68" width="2.7" height="18" fill="#B07219"/>
 <rect x="961.8" y="68" width="1.6" height="18" fill="#3178C6"/>
 <rect x="963.4" y="68" width="1.0" height="18" fill="#E34C26"/>
 <rect x="964.0" y="68" width="1.0" height="18" fill="#79668A"/>
 <circle cx="45" cy="107" r="5" fill="#DA5B0B"/>
 <text x="60" y="112" fill="#F7F3EF" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="start">Jupyter Notebook</text>
-<text x="480" y="112" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="end">93.6%</text>
+<text x="480" y="112" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="end">93.5%</text>
 <circle cx="45" cy="147" r="5" fill="#F2C94C"/>
 <text x="60" y="152" fill="#F7F3EF" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="start">Python</text>
 <text x="480" y="152" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="end">4.6%</text>
