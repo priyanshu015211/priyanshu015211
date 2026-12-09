@@ -39,8 +39,8 @@
 <rect x="811.5" y="188.4" width="34" height="26.6" rx="5" fill="#79668A"/>
 <text x="828.5" y="180.37570621468927" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">65</text>
 <text x="828.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Nov</text>
-<rect x="884.5" y="183.5" width="34" height="31.5" rx="5" fill="#F7C55D"/>
-<text x="901.5" y="175.46045197740114" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">77</text>
+<rect x="884.5" y="162.6" width="34" height="52.4" rx="5" fill="#F7C55D"/>
+<text x="901.5" y="154.57062146892656" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">128</text>
 <text x="901.5" y="243" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="500" text-anchor="middle">Dec</text>
 <text x="56" y="270" fill="#C6BEC9" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="400" text-anchor="start">Monthly totals include public commits, pull requests, issues, and code reviews.</text>
 </svg>
